@@ -33,9 +33,9 @@ jobs:
 
       - name: Extract LifeOS web app
         run: |
-          test -f LifeOS-GitHub-Ready.zip || { echo 'LifeOS ZIP missing'; exit 1; }
+          test -f LifeOS-APK-Workflow.zip
           mkdir -p www
-          unzip -o LifeOS-GitHub-Ready.zip -d www
+          unzip -o LifeOS-APK-Workflow.zip -d www
           test -f www/index.html || { echo 'index.html missing'; exit 1; }
 
       - name: Create Capacitor Android project
